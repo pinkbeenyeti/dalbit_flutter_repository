@@ -1,0 +1,35 @@
+name: dalbit
+description: "DALBIT - AI 음성 합성 기반 스마트 수면 모니터링 앱"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Bluetooth Low Energy (Android/iOS 전용)
+  flutter_blue_plus: ^1.32.12
+
+  # Permissions (Android/iOS)
+  permission_handler: ^11.3.1
+
+  # State management
+  provider: ^6.1.2
+
+  # Network Info (WiFi 정보)
+  network_info_plus: ^5.0.3
+
+  # WiFi Network Scan
+  wifi_scan: ^0.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
